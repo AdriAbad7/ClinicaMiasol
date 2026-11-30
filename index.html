@@ -18,6 +18,8 @@
         <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
         <!-- JavaScript -->
+        <!-- "defer" indica al navegador que descargue el JS mientras procesa el HTML
+        pero que espere a terminar de analizar el documento -->
         <script src="js/main.js" defer></script>
     </head>
 
@@ -27,7 +29,7 @@
             <div class="header-container">
                 <!-- Logo principal -->
                 <a href="index.html" class="logo">
-                    <span class="logo-icon">🐾</span>
+                    <img src="img/logoHuellasMiasol.png" alt="Logo MiaSol" class="logo-icon">
                     <span>Mia<span class="logo-highlight">Sol</span></span>
                 </a>
 
@@ -36,7 +38,7 @@
                     <a href="#inicio" class="nav-link active">Inicio</a>
                     <a href="#servicios" class="nav-link">Servicios</a>
                     <a href="#conocenos" class="nav-link">Conócenos</a>
-                    <a href="#contacto" clas="nav-link">Contacto</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
                 </nav>
 
                 <!-- Botones de la barra de navegación -->
@@ -52,7 +54,8 @@
                     </a>
                 </div>
                 
-                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <button class="menu-toggle" id="menu-toggle"
+                        aria-label="Abrir menú" aria-expanded="false">
                     ☰
                 </button>
                 
@@ -93,10 +96,10 @@
 
                     <!-- Imagen de la portada -->
                     <div class="hero-image">
-                        <img src="img/portadaperro.jpg" alt="Mascota atendida con cariño en MiaSol">
+                        <img src="img/portadaVetPerro.jpg" alt="Mascota atendida con cariño en MiaSol">
                         <!-- Texto bajo la imagen -->
                         <div class="image-label">
-                            <span class="label-icon">🐾</span>
+                            <img src="img/logoHuellasMiasol.png" alt="Logo Miasol" class="label-icon">
                             <div>
                                 <strong>Su salud nos importa</strong>
                                 <small>Cuidamos de ellos como de los nuestros</small>
@@ -111,7 +114,7 @@
             <section class="section services-section" id="servicios">
                 <div class="section-heading">
                     <span class="eyebrow">¿CÓMO PODEMOS AYUDARTE?</span>
-                    <h2>Todo lo que necesita, <span>en buensa manos.</span></h2>
+                    <h2>Todo lo que necesita, <span>en buenas manos.</span></h2>
                     <p>
                         Trabajamos cada día para ofrecer a tu mascota
                         los cuidados que merece.
@@ -121,28 +124,32 @@
                 <div class="services-grid">
                     <!-- Enlaces para llevarte a la página de servicios -->
                     <article class="service-card">
-                        <div class="service-icon">🩺</div>
+                        <img src="img/serviciosConsultas.png" alt="Consultas veterinarias"
+                        class="service-image">
                         <h3>Consultas veterinarias</h3>
                         <p>Revisiones y atención personalizada para cuidar de su salud.</p>
                         <a href="pages/servicios.html">Saber más -></a>
                     </article>
 
                     <article class="service-card">
-                        <div class="service-icon">💉</div>
+                        <img src="img/serviciosVacunacion.png" alt="Vacunación"
+                        class="service-image">
                         <h3>Vacunación</h3>
                         <p>Protección y prevención para mantener a tu mascota sana.</p>
                         <a href="pages/servicios.html">Saber más -></a>
                     </article>
 
                     <article class="service-card">
-                        <div class="service-icon">🦷</div>
+                        <img src="img/serviciosHigiene.png" alt="Higiene y cuidado"
+                        class="service-image">
                         <h3>Higiene y cuidado</h3>
                         <p>Atención para su bienestar, higiene y salud general</p>
                         <a href="pages/servicios.html">Saber más -></a>
                     </article>
 
                     <article class="service-card">
-                        <div class="service-icon">🐕</div>
+                        <img src="img/serviciosSeguimiento.png" alt="Seguimiento médico"
+                        class="service-image">
                         <h3>Seguimiento médico</h3>
                         <p>Control de tratamientos y evolución de cada paciente</p>
                         <a href="pages/servicios.html">Saber más -></a>
@@ -158,15 +165,15 @@
             </section>
 
             <!-- CONÓCENOS -->
-            <section class="section about-section" id="nosotros">
+            <section class="about-section" id="conocenos">
                 <div class="about-image">
-                    <div class="about-image-placeholder">🐶 🐱</div>
+                    <img src="img/equipoVeterinarios.jpg" alt="Equipo veterinarios MiaSol">
                 </div>
 
                 <!-- Título y texto de la sección -->
                 <div class="about-content">
                     <span class="eyebrow">CONÓCENOS</span>
-                    <h2>Detrás de cada cuidado, hay un gran cariño</h2>
+                    <h2>Detrás de cada cuidado, <span>hay un gran cariño</span></h2>
                     <p>
                         En MiaSol creemos que cada mascota merece una atención
                         especial. Nuestro objetivo es ofrecer un trato cercano,
@@ -203,7 +210,7 @@
             <div class="footer-container">
                 <div class="footer-brand">
                     <a href="index.html" class="logo footer-logo">
-                        <span class="logo-icon">🐾</span>
+                        <img src="img/logoHuellasMiasol.png" alt="Logo MiaSol" class="logo-icon">
                         <span>Mia<span class="logo-highlight">Sol</span></span>
                     </a>
                     <p>
@@ -232,9 +239,9 @@
                 <!-- Información extra -->
                 <div class="footer-column">
                     <h3>Contacto</h3>
-                    <p>Teléfono: +34-610101010</p>
+                    <p>Teléfono: (+34)810101010</p>
                     <p>Email: info@miasol.es</p>
-                    <p>Dirección: Calle del Sol, Huelva</p>
+                    <p>Dirección: Calle del Sol 27, Huelva</p>
                 </div>
 
             </div>

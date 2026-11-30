@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <!-- Responsive Design para móvil o tablet -->
+        <meta name="viewport" content="width=device-width, initial-scale="1.0">
+
+        <!-- Título en la etiqueta de la página -->
+        <title>Servicios | MiaSol</title>
+
+        <!-- Conexión con la hoja de estilos -->
+        <!-- Se usan los dos puntos en la ruta para volver a la carpeta inicial y poder acceder
+        después a la carpeta css -->
+        <link rel="stylesheet" href="../css/style.css">
+        <!-- Tipografía de Google cargada desde Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- CABECERA -->
+        <header class="header">
+            <div class="header-container">
+                <!-- Logo principal -->
+                <a href="../index.html" class="logo">
+                    <img src="../img/logoHuellasMiasol.png"
+                        alt="Logo MiaSol"
+                        class="logo-icon">
+                    <span>Mia<span class="logo-highlight">Sol</span></span>
+                </a>
+
+                <!-- Menú de navegación / Barra principal -->
+                <nav class="navigation" id="navigation">
+                    <a href="../index.html" class="nav-link">Inicio</a>
+                    <a href="servicios.html" class="nav-link active">Servicios</a>
+                    <a href="conocenos.html" class="nav-link">Conócenos</a>
+                    <a href="contacto.html" class="nav-link">Contacto</a>
+                </nav>
+
+                <!-- Botones de la esquina superior derecha -->
+                <div class="header-buttons">
+                    <a href="citas.html" class="btn btn-appointment">Pedir cita</a>
+                    <a href="registro.html" class="btn btn-login">Iniciar sesión</a>
+                    <a href="registro.html" class="btn btn-register">Registrarse</a>
+                </div>
+
+                <!-- Botón menú móvil -->
+                <button class="menu-toggle"
+                        id="menu-toggle"
+                        aria-label="Abrir menú"
+                        aria-expanded="false">
+                        ☰
+                </button>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main>
+            <!-- PRESENTACIÓN DE SERVICIOS -->
+            <section class="services-hero">
+                <div class="services-intro">
+                    <span class="section-tag">CUIDAMOS DE ELLOS</span>
+                    <h1>
+                        Nuestros <span>servicios</span>
+                    </h1>
+                    <p><strong>
+                        En MiaSol ofrememos atención veterinaria integral
+                        para cuidar de la salud y el bienestar de tus mascotas
+                        en cada etapa de su vida.
+                    </strong></p>
+                </div>
+            </section>
+
+            <!-- TARJETAS DE SERVICIOS -->
+            <section class="services-page-section">
+                <div class="services-page-grid">
+                    <!-- CONSULTAS -->
+                    <article class="service-page-card">
+                        <img src="../img/serviciosConsultas.png"
+                        alt="Consulta veterinaria de tu mascota">
+
+                        <div class="service-page-content">
+                            <h2>Consultas veterinarias</h2>
+                            <p>
+                                Realizamos revisiones generales y atendemos
+                                cualquier problema de salud de tu mascota,
+                                ofreciendo un diagnóstico y tratamiento
+                                adaptado a sus necesidades.
+                            </p>
+
+                            <a href="citas.html" class="service-link">
+                                Solicitar consulta =>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- VACUNACIÓN -->
+                    <article class="service-page-card">
+                        <img src="../img/serviciosVacunacion.png"
+                            alt="Vacunación de tu mascota">
+                        
+                        <div class="service-page-content">
+                            <h2>Vacunación</h2>
+                            <p>
+                                Protegemos a tu mascota frente a enfermedades
+                                mediante programas de vacunación y
+                                recomendaciones preventivas personalizadas.
+                            </p>
+
+                            <a href="citas.html" class="service-link">
+                                Solicitar vacunación =>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- HIGIENE -->
+                    <article class="service-page-card">
+                        <img src="../img/serviciosHigiene.png"
+                            alt="Cuidado e higiene de tu mascota">
+                        <div class="service-page-content">
+                            <h2>Higiene y cuidado</h2>
+                            <p>
+                                Cuidamos de su higiene y bienestar mediante
+                                servicios de limpieza, revisión de piel,
+                                pelaje, oídos y uñas.
+                            </p>
+                            
+                            <a href="citas.html" class="service-link">
+                                Solicitar servicio =>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- SEGUIMIENTO -->
+                    <article class="service-page-card">
+                        <img src="../img/serviciosSeguimiento.png"
+                            alt="Seguimiento activo de tu mascota">
+
+                        <div class="service-page-content">
+                            <h2>Seguimiento médico</h2>
+                            <p>
+                                Realizamos un seguimiento personalizado
+                                de la evolución de tu mascota, controlando
+                                sus tratamientos y revisiones periódicas.
+                            </p>
+
+                            <a href="citas.html" class="service-link">
+                                Solicitar seguimiento =>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- PEDIR CITA -->
+            <section class="services-cta">
+                <h2>Su bienestar es nuestra prioridad</h2>
+                <p><strong>
+                    Estamos aquí para cuidar de tu mascota.
+                    Pide una cita y déjanos ayudarte.
+                </strong></p>
+
+                <a href="citas.html" class="btn btn-primary">
+                    <strong>Pedir una cita</strong>
+                </a>
+            </section>
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <img src="../img/logoHuellasMiasol.png"
+                            alt="Logo MiaSol"
+                            class="logo-icon">
+                        <span>MiaSol</span>
+                    </a>
+
+                    <p>
+                        Cuidamos de quienes forman parte de tu familia.
+                        Su salud y bienestar son nuestra prioridad.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Enlaces rápidos</h3>
+                    <a href="../index.html">Inicio</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="conocenos.html">Conócenos</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <p>Teléfono: (+34)810101010</p>
+                    <p>Email: info@miasol.es</p>
+                    <p>Dirección: Calle del Sol 27, Huelva</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 MiaSol. Todos los derechos reservados.</p>
+                <p>El bienestar de tu mascota, nuestra prioridad</p>
+            </div>
+        </footer>
+
+        <!-- JAVASCRIPT -->
+        <!-- Ponemos el JS aquí porque en este punto el navegador ya ha leído
+        todo el HTML antes de ejecutarlo -->
+        <script src="../js/main.js"></script>
+        
+    </body>
+</html>
