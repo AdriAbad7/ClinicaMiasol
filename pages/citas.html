@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pedir cita | MiaSol</title>
+
+        <link rel="stylesheet" href="../css/style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+        <script src="../js/main.js" defer></script>
+    </head>
+
+    <body>
+        <!-- CABECERA -->
+        <header class="header">
+            <div class="header-container">
+                <a href="../index.html" class="logo">
+                    <img src="../img/logoHuellasMiasol.png" alt="Logo MiaSol" class="logo-icon">
+                    <span>Mia<span class="logo-highlight">Sol</span></span>
+                </a>
+
+                <nav class="navigation" id="navigation">
+                    <a href="../index.html#inicio" class="nav-link">Inicio</a>
+                    <a href="../index.html#servicios" class="nav-link">Servicios</a>
+                    <a href="conocenos.html" class="nav-link">Conócenos</a>
+                    <a href="contacto.html" class="nav-link">Contacto</a>
+                </nav>
+
+                <div class="header-buttons">
+                    <a href="citas.html" class="btn btn-appointment">Pedir cita</a>
+                    <a href="registro.html" class="btn btn-login">Iniciar sesión</a>
+                    <a href="registro.html" class="btn btn-register">Registrarse</a>
+                </div>
+
+                <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Abrir menú" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main>
+            <!-- PRESENTACIÓN -->
+            <section class="appointment-hero">
+                <div class="appointment-hero-content">
+                    <span class="appointment-eyebrow">ESTAMOS AQUÍ PARA CUIDAR DE ELLOS</span>
+
+                    <h1>Solicita tu cita</h1>
+                    <p>
+                        Queremos ofrecerle a tu mascota la mejor atención.
+                        Completa los siguientes datos y cuéntanos qué necesita.
+                    </p>
+                </div>
+            </section>
+
+            <!-- FORMULARIO DE CITAS -->
+            <section class="appointment-section">
+                <div class="appointment-container">
+                    <form class="appointment-form">
+                        <!-- BLOQUE 1: PROPIETARIO -->
+                        <div class="appointment-card">
+                            <div class="appointment-card-heading">
+                                <div class="appointment-number">01</div>
+
+                                <div>
+                                    <h2>Datos del propietario</h2>
+                                    <p>Información de la persona responsable de la mascota.</p>
+                                </div>
+                            </div>
+
+                            <div class="appointment-field-grid">
+                                <div class="form-group">
+                                    <label for="owner-name">Nombre</label>
+                                    <input
+                                        type="text"
+                                        id="owner-name"
+                                        name="nombre"
+                                        placeholder="Tu nombre"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="owner-surname">Apellidos</label>
+                                    <input
+                                        type="text"
+                                        id="owner-surname"
+                                        name="apellidos"
+                                        placeholder="Tus apellidos"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="owner-email">Correo electrónico</label>
+                                    <input
+                                        type="email"
+                                        id="owner-email"
+                                        name="email"
+                                        placeholder="ejemplo@correo.com"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="owner-phone">Teléfono</label>
+                                    <input
+                                        type="tel"
+                                        id="owner-phone"
+                                        name="telefono"
+                                        placeholder="Tu número de teléfono"
+                                        required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- BLOQUE 2: MASCOTA -->
+                        <div class="appointment-card">
+                            <div class="appointment-card-heading">
+                                <div class="appointment-number">02</div>
+
+                                <div>
+                                    <h2>Datos de tu mascota</h2>
+                                    <p>Cuéntanos quién es tu compañero y qué necesita.</p>
+                                </div>
+                            </div>
+
+                            <div class="appointment-field-grid">
+                                <div class="form-group">
+                                    <label for="pet-name">Nombre de tu mascota</label>
+                                    <input
+                                        type="text"
+                                        id="pet-name"
+                                        name="nombre_mascota"
+                                        placeholder="Nombre de tu mascota"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="pet-type">Tipo de animal</label>
+                                    <select id="pet-type" name="tipo_animal" required>
+                                        <option value="">-- Selecciona una opción --</option>
+                                        <option value="perro">Perro</option>
+                                        <option value="gato">Gato</option>
+                                        <option value="ave">Ave</option>
+                                        <option value="roedor">Roedor</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="pet-age">Edad de tu mascota</label>
+                                    <input
+                                        type="number"
+                                        id="pet-age"
+                                        name="edad"
+                                        min="0"
+                                        max="100"
+                                        placeholder="Edad">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="appointment-reason">Motivo de la consulta</label>
+                                    <select id="appointment-reason" name="motivo" required>
+                                        <option value="">-- Selecciona un motivo --</option>
+                                        <option value="revision">Revisión general</option>
+                                        <option value="vacunacion">Vacunación</option>
+                                        <option value="enfermedad">Enfermedad o molestias</option>
+                                        <option value="higiene">Higiene y cuidado</option>
+                                        <option value="seguimiento">Seguimiento médico</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="appointment-date">Fecha de la consulta</label>
+                                    <input
+                                        type="date"
+                                        id="appointment-date"
+                                        name="fecha"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="appointment-time">Hora de la cita</label>
+                                    <select id="appointment-time" name="hora" required>
+                                        <option value="">-- Selecciona una hora --</option>
+                                        <option value="09:00">09:00</option>
+                                        <option value="10:00">10:00</option>
+                                        <option value="11:00">11:00</option>
+                                        <option value="12:00">12:00</option>
+                                        <option value="13:00">13:00</option>
+                                        <option value="16:00">16:00</option>
+                                        <option value="17:00">17:00</option>
+                                        <option value="18:00">18:00</option>
+                                        <option value="19:00">19:00</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group appointment-message-group">
+                                <label for="appointment-message">Información adicional</label>
+                                <textarea
+                                    id="appointment-message"
+                                    name="mensaje"
+                                    rows="5"
+                                    placeholder="Cuéntanos cualquier detalle que debamos conocer sobre tu mascota..."></textarea>
+                            </div>
+                            
+                        </div>
+
+                        <!-- AVISO Y BOTÓN -->
+                        <div class="appointment-submit-area">
+                            <p class="appointment-notice">
+                                <strong>Importante:</strong> La fecha y hora seleccionadas
+                                son preferencias. La cita no quedará confirmada hasta
+                                que la clínica se ponga en contacto contigo.
+                            </p>
+
+                            <button type="submit" class="btn btn-appointment appointment-submit">
+                                Solicitar cita
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo footer-logo">
+                        <img src="../img/logoHuellasMiasol.png" alt="Logo MiaSol" class="logo-icon">
+                        <span>Mia<span class="logo-highlight">Sol</span></span>
+                    </a>
+
+                    <p>
+                        Cuidamos de ellos con el cariño y la profesionalidad
+                        que se merecen.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Navegación</h3>
+                    <a href="../index.html#inicio">Inicio</a>
+                    <a href="../index.html#servicios">Servicios</a>
+                    <a href="conocenos.html">Conócenos</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Información</h3>
+                    <a href="citas.html">Pedir cita</a>
+                    <a href="registro.html">Área de clientes</a>
+                    <a href="servicios.html">Nuestros servicios</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p>Teléfono: (+34)810101010</p>
+                    <p>Email: info@miasol.es</p>
+                    <p>Dirección: Calle del Sol 27, Huelva</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 MiaSol. Todos los derechos reservados.</p>
+                <p>El bienestar de tu mascota, nuestra prioridad</p>
+            </div>
+        </footer>
+    </body>
+</html>
