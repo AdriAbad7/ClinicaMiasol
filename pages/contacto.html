@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Contacto | MiaSol</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+        <script src="../js/main.js" defer></script>
+    </head>
+
+    <body>
+        <!-- CABECERA -->
+        <header class="header">
+            <div class="header-container">
+                <a href="../index.html" class="logo">
+                    <img src="../img/logoHuellasMiasol.png" alt="Logo MiaSol" class="logo-icon">
+                    <span>Mia<span class="logo-highlight">Sol</span></span>
+                </a>
+
+                <nav class="navigation" id="navigation">
+                     <a href="../index.html#inicio" class="nav-link">Inicio</a>
+                    <a href="../index.html#servicios" class="nav-link">Servicios</a>
+                    <a href="conocenos.html" class="nav-link">Conócenos</a>
+                    <a href="contacto.html" class="nav-link active">Contacto</a>
+                </nav>
+
+                <div class="header-buttons">
+                    <a href="citas.html" class="btn btn-appointment">Pedir cita</a>
+                    <a href="registro.html" class="btn btn-login">Iniciar sesión</a>
+                    <a href="registro.html" class="btn btn-register">Registrarse</a>
+                </div>
+
+                <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Abrir menú" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main>
+            <!-- PRESENTACIÓN -->
+            <section class="contact-page-hero">
+                <div class="contact-page-hero-content">
+                    <span class="contact-eyebrow">ESTAMOS AQUÍ PARA AYUDARTE</span>
+                    <h1>Contacta con nosotros</h1>
+                    <p>
+                        En MiaSol estaremos encantados de atenderte.
+                        Escríbenos y resolveremos cualquier duda sobre
+                        la salud y el bienestar de tu mascota.
+                    </p>
+                </div>
+            </section>
+
+            <!-- CONTACTO Y FORMULARIO -->
+            <section class="contact-page-section">
+                <div class="contact-page-container">
+                    <!-- INFORMACIÓN DE CONTACTO -->
+                    <div class="contact-info">
+                        <h2>¿Hablamos?</h2>
+                        <p class="contact-info-intro">
+                            Puedes visitarnos, llamarnos o escribirnos.
+                            Estaremos encantados de ayudarte.
+                        </p>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📍</div>
+                            <div>
+                                <h3>Dirección</h3>
+                                <p>Calle del Sol 27<br>Huelva, España</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📞</div>
+                            <div>
+                                <h3>Teléfono</h3>
+                                <p>(+34)810101010</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">✉️</div>
+                            <div>
+                                <h3>Correo electrónico</h3>
+                                <p>info@miasol.es</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">🕒</div>
+                            <div>
+                                <h3>Horario de atención</h3>
+                                <p>
+                                    Lunes a viernes: 9:00 - 20:00<br>
+                                    Sábado: 10:00 - 14:00
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FORMULARIO VISUAL -->
+                    <div class="contact-form-container">
+                        <h2>Envíanos un mensaje</h2>
+                        <p class="contact-form-intro">
+                            Rellena el siguiente formulario y cuéntanos
+                            cómo podemos ayudarte.
+                        </p>
+
+                        <form class="contact-form">
+                            <div class="contact-form-row">
+                                <div class="form-group">
+                                    <label for="contact-name">Nombre</label>
+                                    <!-- "required" hace que es usuario se vea obligado a rellenar
+                                    el campo. En caso contrario el navegador impedirá enviar
+                                    el formulario -->
+                                    <input
+                                        type="text"
+                                        id="contact-name"
+                                        name="nombre"
+                                        placeholder="Tu nombre"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contact-surname">Apellido</label>
+                                    <input
+                                        type="text"
+                                        id="contact-surname"
+                                        name="apellidos"
+                                        placeholder="Tus apellidos"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email">Correo electrónico</label>
+                                <input
+                                    type="email"
+                                    id="contact-email"
+                                    name="email"
+                                    placeholder="ejemplo@correo.com"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-phone">Teléfono</label>
+                                <input
+                                    type="tel"
+                                    id="contact-phone"
+                                    name="telefono"
+                                    placeholder="Tu número de teléfono">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-subject">Asunto</label>
+                                <select id="contact-subject" name="asunto" required>
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="consulta">Consulta general</option>
+                                    <option value="servicios">Información sobre servicios</option>
+                                    <option value="mascota">Consulta sobre mi mascota</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message">Mensaje</label>
+                                <textarea
+                                    id="contact-message"
+                                    name="mensaje"
+                                    rows="5"
+                                    placeholder="Escribe aquí tu mensaje..."
+                                    required></textarea>
+                            </div>
+
+                            <div class="contact-privacy">
+                                <input
+                                    type="checkbox"
+                                    id="contact-privacy"
+                                    name="privacidad"
+                                    required>
+                                <label for="contact-privacy">
+                                    He leído y acepto la política de privacidad.
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-appointment contact-submit">
+                                Enviar mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo footer-logo">
+                        <img src="../img/logoHuellasMiasol.png" alt="Logo MiaSol" class="logo-icon">
+                        <span>Mia<span class="logo-highlight">Sol</span></span>
+                    </a>
+                    <p>
+                        Cuidamos de ellos con el cariño y la profesionalidad
+                        que se merecen.
+                    </p>
+                </div>
+
+                <!-- Pequeña barra de navegación -->
+                <div class="footer-column">
+                    <h3>Navegación</h3>
+                    <a href="../index.html#inicio">Inicio</a>
+                    <a href="../index.html#servicios">Servicios</a>
+                    <a href="conocenos.html">Conócenos</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <!-- Otra pequeña barra con otras opciones -->
+                <div class="footer-column">
+                    <h3>Información</h3>
+                    <a href="citas.html">Pedir cita</a>
+                    <a href="registro.html">Área de clientes</a>
+                    <a href="servicios.html">Nuestros servicios</a>
+                </div>
+
+                <!-- Información extra -->
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p>Teléfono: (+34)810101010</p>
+                    <p>Email: info@miasol.es</p>
+                    <p>Dirección: Calle del Sol 27, Huelva</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 MiaSol. Todos los derechos reservados.</p>
+                <p>El bienestar de tu mascota, nuestra prioridad</p>
+            </div>
+        </footer>
+    </body>
+</html>
