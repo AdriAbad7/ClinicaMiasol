@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Acceso de clientes | MiaSol</title>
+
+        <link rel="stylesheet" href="../css/style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+        <script src="../js/main.js" defer></script>
+    </head>
+
+    <body>
+        <!-- CABECERA -->
+        <header class="header">
+            <div class="header-container">
+                <a href="../index.html" class="logo">
+                    <img src="../img/logoHuellasMiasol.png" alt="Logo MiaSol" class="logo-icon">
+                    <span>Mia<span class="logo-highlight">Sol</span></span>
+                </a>
+
+                <nav class="navigation" id="navigation">
+                    <a href="../index.html#inicio" class="nav-link">Inicio</a>
+                    <a href="../index.html#servicios" class="nav-link">Servicios</a>
+                    <a href="conocenos.html" class="nav-link">Conócenos</a>
+                    <a href="contacto.html" class="nav-link">Contacto</a>
+
+                    <!-- Enlaces adicionales para el menú móvil -->
+                    <a href="registro.html?panel=login" class="nav-link mobile-only-link">Iniciar sesión</a>
+                    <a href="registro.html?panel=register" class="nav-link mobile-only-link">Registrarse</a>
+                </nav>
+
+                <div class="header-buttons">
+                    <a href="citas.html" class="btn btn-appointment">Pedir cita</a>
+                    <a href="registro.html?panel=login" class="btn btn-login">Iniciar sesión</a>
+                    <a href="registro.html?panel=register" class="btn btn-register">Registrarse</a>
+                    
+                    <button class="theme-toggle" id="theme-toggle"
+                            type="button" aria-label="Activar modo oscuro"
+                            title="Cambiar tema">
+                        🌙
+                    </button>
+                </div>
+
+                <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Abrir menú" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main>
+            <!-- PRESENTACIÓN -->
+            <section class="account-hero">
+                <div class="account-hero-content">
+                    <span class="account-eyebrow">TU ESPACIO EN MIASOL</span>
+
+                    <h1>Bienvenido a MiaSol</h1>
+                    <p>
+                        Accede a tu cuenta o regístrate para estar más cerca
+                        del cuidado y bienestar de tu mascota.
+                    </p>
+                </div>
+            </section>
+
+            <section class="account-section">
+                <div class="account-container">
+                    <!-- PESTAÑAS -->
+                    <div class="account-tabs" role="tablist" aria-label="Acceso de clientes">
+                        <button
+                            type="button"
+                            class="account-tab active"
+                            id="login-tab"
+                            role="tab"
+                            aria-selected="true"
+                            aria-controls="login-panel">
+                            Iniciar sesión
+                        </button>
+
+                        <button
+                            type="button"
+                            class="account-tab"
+                            id="register-tab"
+                            role="tab"
+                            aria-selected="false"
+                            aria-controls="register-panel">
+                            Registrarse
+                        </button>
+                    </div>
+
+                    <!-- FORMULARIO DE INICIO DE SESIÓN -->
+                    <div class="account-panel" id="login-panel" role="tabpanel" aria-labelledby="login-tab">
+                        <div class="account-panel-heading">
+                            <h2>¡Qué alegría verte de nuevo!</h2>
+                            <p>Introduce tus datos para acceder a tu cuenta</p>
+                        </div>
+
+                        <form class="account-form" id="login-form">
+                            <div class="form-group">
+                                <label for="login-email">Correo electrónico</label>
+                                <input
+                                    type="email"
+                                    id="login-email"
+                                    name="email"
+                                    placeholder="ejemplo@correo.com"
+                                    autocomplete="email"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="login-password">Contraseña</label>
+                                <input
+                                    type="password"
+                                    id="login-password"
+                                    name="password"
+                                    placeholder="Introduce tu contraseña"
+                                    autocomplete="current-password"
+                                    required>
+                            </div>
+
+                            <div class="account-form-options">
+                                <label class="remember-option">
+                                    <input type="checkbox" name="recordar">
+                                    <span>Recordar sesión</span>
+                                </label>
+
+                                <a href="#" class="account-link" id="forgot-password">
+                                    ¿Has olvidado tu contraseña?
+                                </a>
+                            </div>
+
+                            <button type="submit" class="btn btn-appointment account-submit">
+                                Iniciar sesión
+                            </button>
+                        </form>
+
+                        <p class="account-switch-text">
+                            ¿Todavía no tienes cuenta?
+                            <button type="button" class="account-inline-link" data-show-panel="register">
+                                Regístrate aquí
+                            </button>
+                        </p>
+                    </div>
+
+                    <!-- FORMULARIO DE REGISTRO -->
+                    <div class="account-panel" id="register-panel" role="tabpanel" aria-labelledby="register-tab" hidden>
+                        <div class="account-panel-heading">
+                            <h2>Crea tu cuenta en MiaSol</h2>
+                            <p>Regístrate para disfrutar de nuestros servicios.</p>
+                        </div>
+
+                        <form class="account-form" id="register-form">
+                            <div class="account-fields-grid">
+                                <div class="form-group">
+                                    <label for="register-name">Nombre</label>
+                                    <input
+                                        type="text"
+                                        id="register-name"
+                                        name="nombre"
+                                        placeholder="Tu nombre"
+                                        autocomplete="given-name"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="register-surname">Apellidos</label>
+                                    <input
+                                        type="text"
+                                        id="register-surname"
+                                        name="apellidos"
+                                        placeholder="Tus apellidos"
+                                        autocomplete="family-name"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-email">Correo electrónico</label>
+                                <input
+                                    type="email"
+                                    id="register-email"
+                                    name="email"
+                                    placeholder="ejemplo@correo.com"
+                                    autocomplete="email"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-phone">Teléfono</label>
+                                <input
+                                    type="tel"
+                                    id="register-phone"
+                                    name="telefono"
+                                    placeholder="Tu número de teléfono"
+                                    autocomplete="tel"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-password">Contraseña</label>
+                                <input
+                                    type="password"
+                                    id="register-password"
+                                    name="password"
+                                    placeholder="Crea una contraseña"
+                                    autocomplete="new-password"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-confirm-password">Confirmar contraseña</label>
+                                <input
+                                    type="password"
+                                    id="register-confirm-password"
+                                    name="confirmar_password"
+                                    placeholder="Repite tu contraseña"
+                                    autocomplete="new-password"
+                                    required>
+                            </div>
+
+                            <div class="account-privacy">
+                                <input
+                                    type="checkbox"
+                                    id="register-privacy"
+                                    name="privacidad"
+                                    required>
+                                <label for="register-privacy">
+                                    He leído y acepto la política de privacidad.
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-appointment account-submit">
+                                Crear cuenta
+                            </button>
+                        </form>
+
+                        <p class="account-switch-text">
+                            ¿Ya tienes una cuenta?
+                            <button type="button" class="account-inline-link" data-show-panel="login">
+                                Inicia sesión
+                            </button>
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo footer-logo">
+                        <img src="../img/logoHuellasMiasol.png" alt="Logo MiaSol" class="logo-icon">
+                        <span>Mia<span class="logo-highlight">Sol</span></span>
+                    </a>
+
+                    <p>
+                        Cuidamos de ellos con el cariño y la profesionalidad
+                        que se merecen.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Navegación</h3>
+                    <a href="../index.html#inicio">Inicio</a>
+                    <a href="../index.html#servicios">Servicios</a>
+                    <a href="conocenos.html">Conócenos</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Información</h3>
+                    <a href="citas.html">Pedir cita</a>
+                    <a href="registro.html">Área de clientes</a>
+                    <a href="servicios.html">Nuestros servicios</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p>Teléfono: (+34)810101010</p>
+                    <p>Email: info@miasol.es</p>
+                    <p>Dirección: Calle del Sol 27, Huelva</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 MiaSol. Todos los derechos reservados.</p>
+                <p>El bienestar de tu mascota, nuestra prioridad</p>
+            </div>
+        </footer>
+    </body>
+</html>

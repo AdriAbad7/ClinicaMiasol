@@ -15,6 +15,17 @@ elemento que haya utilziado un color específico. */
     --light: #f7faf9;
 }
 
+/* MODO OSCURO */
+[data-theme="dark"] {
+    --primary: #35b8ad;
+    --primary-dark: #24988f;
+    --secondary: #203b38;
+    --dark: #e8f1ef;
+    --text: #b7c8c5;
+    --white: #172725;
+    --light: #203330;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -58,6 +69,11 @@ img {
     z-index: 1000;
     /* Se añade sombra bajo la barra */
     box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* SOMBRA DE LA CABECERA EN MODO OSCURO */
+[data-theme="dark"] .header {
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.25);
 }
 
 /* Posiciona el header centrado */
@@ -194,6 +210,11 @@ sobre la que estemos */
     overflow: hidden;
 }
 
+/* Portada en modo oscuro */
+[data-theme="dark"] .hero {
+    background: linear-gradient(120deg, #203b38, #172725);
+}
+
 /* Coloca el texto de la portada a la izquierda y la imagen a la derecha */
 .hero-container {
     max-width: 1300px;
@@ -303,6 +324,13 @@ Cuidado profesional */
     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
     width: max-content;
     max-width: 90%;
+}
+
+/* Tarjeta de la imagen en modo oscuro */
+[data-theme="dark"] .image-label {
+    background-color: #203330;
+    color: #e8f1ef;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
 }
 
 /* Da tañamo al icono de la etiqueta de la imagen principal */
@@ -576,7 +604,7 @@ elementos */
 .footer-column a,
 .footer-column p {
     color: #b6c9c5;
-    font-size: 16;
+    font-size: 16px;
 }
 
 /* Da luz al elemento de la columna sobre el que se pasa el cursor */
@@ -661,7 +689,18 @@ y las fuentes de los textos */
         display: flex;
     }
 
+    .navigation .mobile-only-link {
+        display: block;
+    }
+
     .header-buttons {
+        display: flex;
+        position: absolute;
+        top: 16px;
+        right: 65px;
+    }
+
+    .header-buttons .btn {
         display: none;
     }
 
@@ -702,6 +741,12 @@ y las fuentes de los textos */
 
     .footer-container {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content .btn {
+        display: block;
+        width: fit-content;
+        margin: 35px auto 0;
     }
 }
 
@@ -766,6 +811,12 @@ y las fuentes de los textos */
         flex-direction: column;
     }
 }
+
+/* Esto oculta en ordenador los enlaces adicionales del móvil */
+.mobile-only-link {
+    display: none;
+}
+
 
 /* =============================== */
 /* ===== PÁGINA DE SERVICIOS ===== */
@@ -1543,7 +1594,7 @@ y las fuentes de los textos */
 
 .appointment-form input,
 .appointment-form select,
-.appointment-form texarea {
+.appointment-form textarea {
     width: 100%;
     padding: 13px 15px;
     border: 1px solid #dddddd;
@@ -1656,4 +1707,406 @@ podrían sobreescribirla */
         width: 100%;
         text-align: center;
     }
+}
+
+/* ================================================== */
+/* ===== PÁGINA DE REGISTRO E INICIO DE SESIÓN ====== */
+/* ================================================== */
+/* PRESENTACIÓN */
+.account-hero {
+    background-color: var(--light);
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.account-hero-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.account-eyebrow {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.account-hero h1 {
+    color: var(--dark);
+    font-size: 42px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.account-hero p {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* CONTENEDOR DE ACCESO */
+.account-section {
+    background-color: var(--white);
+    padding: 75px 20px;
+}
+
+.account-container {
+    max-width: 550px;
+    margin: 0 auto;
+    background-color: var(--light);
+    border-radius: 20px;
+    padding: 35px;
+}
+
+/* PESTAÑAS */
+.account-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 6px;
+    background-color: var(--white);
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.account-tab {
+    border: none;
+    border-radius: 9px;
+    padding: 13px 10px;
+    background-color: transparent;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.account-tab.active {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+/* PANELES */
+.account-panel[hidden] {
+    display: none !important;
+}
+
+.account-panel-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.account-panel-heading h2 {
+    color: var(--dark);
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.account-panel-heading p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FORMULARIOS */
+.account-form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.account-form .form-group label {
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.account-form input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    background-color: var(--white);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.account-form input:focus {
+    border-color: var(--primary);
+}
+
+.account-form input::placeholder {
+    color: #999999;
+}
+
+/* DISTRIBUCIÓN DE CAMPOS DE REGISTRO */
+.account-fields-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* OPCIONES DE INICIO DE SESIÓN */
+.account-form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.remember-option {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.remember-option input,
+.account-privacy input {
+    accent-color: var(--primary);
+}
+
+.account-link,
+.account-inline-link {
+    color: var(--primary-dark);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.account-link:hover,
+.account-inline-link:hover {
+    text-decoration: underline;
+}
+
+/* PRIVACIDAD */
+.account-privacy {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.account-privacy input {
+    margin-top: 4px;
+}
+
+.account-privacy label {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* BOTONES */
+.account-submit {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    padding: 14px 20px;
+}
+
+/* ENLACES PARA CAMBIAR DE FORMULARIO */
+.account-switch-text {
+    text-align: center;
+    color: var(--text);
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.account-inline-link {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 850px) {
+    .account-hero {
+        padding: 60px 20px;
+    }
+
+    .account-hero h1 {
+        font-size: 34px;
+    }
+
+    .account-section {
+        padding: 55px 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .account-hero h1 {
+        font-size: 29px;
+    }
+
+    .account-container {
+        padding: 25px 20px;
+    }
+
+    .account-panel-heading h2 {
+        font-size: 21px;
+    }
+
+    .account-fields-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .account-form-options {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* ==================================== */
+/* ===== AJUSTES DEL MODO OSCURO ====== */
+/* ==================================== */
+/* ENLACES DE NAVEGACIÓN */
+[data-theme="dark"] .nav-link {
+    color: var(--dark)
+}
+
+[data-theme="dark"] .nav-link:hover,
+[data-theme="dark"] .nav-link.active {
+    color: var(--primary);
+}
+
+/* BOTONES */
+[data-theme="dark"] .btn {
+    color: var(--dark);
+}
+
+/* AJUSTE DE BOTONES EN MODO OSCURO */
+/* Botones principales */
+[data-theme="dark"] .btn-appointment,
+[data-theme="dark"] .btn-primary {
+    color: #ffffff;
+}
+
+/* Botón iniciar sesión */
+[data-theme="dark"] .btn-login {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+[data-theme="dark"] .btn-login:hover {
+    background-color: var(--secondary);
+}
+
+/* Botón registrarse */
+[data-theme="dark"] .btn-register {
+    background-color: #e8f1ef;
+    color: #172725;
+}
+
+[data-theme="dark"] .btn-register:hover {
+    background-color: #cbdad6;
+}
+
+/* Botón del menú móvil */
+[data-theme="dark"] .menu-toggle {
+    color: var(--dark);
+}
+
+/* Botón de cambiar tema */
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    background-color: var(--secondary);
+    color: var(--dark);
+    font-size: 19px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+.theme-toggle:hover {
+    background-color: var(--primary);
+    box-shadow: 0 0 8px rgba(22, 139, 131, 0.45),
+                0 0 18px rgba(22, 139, 131, 0.25);
+    filter: brightness(1.1);
+}
+
+/* FOOTER */
+[data-theme="dark"] .footer {
+    background-color: #101f1e;
+    color: #e8f1ef;
+}
+
+[data-theme="dark"] .footer-logo {
+    color: #e8f1ef;
+}
+
+[data-theme="dark"] .footer-column h3 {
+    color: #e8f1ef;
+}
+
+[data-theme="dark"] .footer-column a,
+[data-theme="dark"] .footer-column p,
+[data-theme="dark"] .footer-brand p,
+[data-theme="dark"] .footer-bottom {
+    color: #b7c8c5;
+}
+
+[data-theme="dark"] .footer-column a:hover {
+    color: #ffffff;
+}
+
+/* ENLACES DE INICIAR SESIÓN Y REGISTRO */
+[data-theme="dark"] .account-link,
+[data-theme="dark"] .account-inline-link {
+    color: #48c8bc;
+}
+
+[data-theme="dark"] .account-inline-link {
+    background-color: #294440;
+    border-color: #42645e;
+}
+
+/* CAMPOS DE FORMULARIOS DE CITAS */
+[data-theme="dark"] .appointment-form input,
+[data-theme="dark"] .appointment-form select,
+[data-theme="dark"] .appointment-form textarea {
+    background-color: #203330;
+    border-color: #45605b;
+}
+
+[data-theme="dark"] .appointment-form input::placeholder,
+[data-theme="dark"] .appointment-form textarea::placeholder {
+    color: #a9bfba;
+}
+
+[data-theme="dark"] .appointment-form input:focus,
+[data-theme="dark"] .appointment-form select:focus,
+[data-theme="dark"] .appointment-form textarea:focus {
+    border-color: var(--primary);
+}
+
+/* CAMPOS DE FORMULARIOS DE CONTACTO */
+[data-theme="dark"] .contact-form input:not([type="checkbox"]),
+[data-theme="dark"] .contact-form select,
+[data-theme="dark"] .contact-form textarea {
+    background-color: #203330;
+    border-color: #45605b;
+    color: #e8f1ef;
+}
+
+[data-theme="dark"] .contact-form input::placeholder,
+[data-theme="dark"] .contact-form textarea::placeholder {
+    color: #a9bfba;
 }

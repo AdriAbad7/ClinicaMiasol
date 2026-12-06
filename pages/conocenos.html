@@ -39,6 +39,10 @@
                     <a href="servicios.html" class="nav-link">Servicios</a>
                     <a href="conocenos.html" class="nav-link active">Conócenos</a>
                     <a href="contacto.html" class="nav-link">Contacto</a>
+
+                    <!-- Estos dos enlaces solo aparecen en el menú móvil -->
+                    <a href="registro.html?panel=login" class="nav-link mobile-only-link">Iniciar sesión</a>
+                    <a href="registro.html?panel=register" class="nav-link mobile-only-link">Registrarse</a>
                 </nav>
 
                 <!-- Botones de navegación -->
@@ -47,13 +51,18 @@
                         Pedir cita
                     </a>
 
-                    <a href="registro.html" class="btn btn-login">
+                    <a href="registro.html?panel=login" class="btn btn-login">
                         Iniciar sesión
                     </a>
-
-                    <a href="registro.html" class="btn btn-register">
+                    <a href="registro.html?panel=register" class="btn btn-register">
                         Registrarse
                     </a>
+
+                    <button class="theme-toggle" id="theme-toggle"
+                            type="button" aria-label="Activar modo oscuro"
+                            title="Cambiar tema">
+                        🌙
+                    </button>
                 </div>
 
                 <!-- Botón menú móvil -->

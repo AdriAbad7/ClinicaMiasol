@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <!-- Responsive Design para móvil o tablet -->
-        <meta name="viewport" content="width=device-width, initial-scale="1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
         <!-- Título en la etiqueta de la página -->
         <title>Servicios | MiaSol</title>
@@ -38,11 +38,27 @@
                     <a href="contacto.html" class="nav-link">Contacto</a>
                 </nav>
 
+                <!-- Estos dos enlaces solo aparecen en el menú móvil -->
+                    <a href="pages/registro.html?panel=login" class="nav-link mobile-only-link">Iniciar sesión</a>
+                    <a href="pages/registro.html?panel=register" class="nav-link mobile-only-link">Registrarse</a>
+
                 <!-- Botones de la esquina superior derecha -->
                 <div class="header-buttons">
-                    <a href="citas.html" class="btn btn-appointment">Pedir cita</a>
-                    <a href="registro.html" class="btn btn-login">Iniciar sesión</a>
-                    <a href="registro.html" class="btn btn-register">Registrarse</a>
+                    <a href="pages/citas.html" class="btn btn-appointment">
+                        Pedir cita
+                    </a>
+                    <a href="pages/registro.html?panel=login" class="btn btn-login">
+                        Iniciar sesión
+                    </a>
+                    <a href="pages/registro.html?panel=register" class="btn btn-register">
+                        Registrarse
+                    </a>
+
+                    <button class="theme-toggle" id="theme-toggle"
+                            type="button" aria-label="Activar modo oscuro"
+                            title="Cambiar tema">
+                        🌙
+                    </button>
                 </div>
 
                 <!-- Botón menú móvil -->
