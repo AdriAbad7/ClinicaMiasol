@@ -117,9 +117,43 @@ if (loginForm) {
     });
 }
 
+// ENVÍO DEL FORMULARIO DE REGISTRO A PHP
 if (registerForm) {
-    registerForm.addEventListener("submit", event => {
+    registerForm.addEventListener("submit", async event => {
         event.preventDefault();
+
+        const submitButton = registerForm.querySelector(
+            'button[type="submit"]'
+        );
+
+        submitButton.disabled = true;
+        submitButton.textContent = "Creando cuenta..";
+
+        try {
+            const response = await fetch(
+                "../api/auth/register.php",
+                {
+                    method: "POST",
+                    body: new FormData(registerForm)
+                }
+            );
+
+            const result = await response.json();
+
+            alert(result.message);
+
+            if (result.success) {
+                registerForm.reset();
+                showAccountPanel("login");
+            }
+
+        } catch (error) {
+            alert("No se ha podido conectar con el servidor.");
+
+        } finally {
+            submitButton.disabled = false;
+            submitButton.textContent = "Crear cuenta";
+        }
     });
 }
 
